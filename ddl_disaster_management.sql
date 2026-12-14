@@ -1,6 +1,3 @@
-    -- Tables are created in dependency order: a table that is referenced
-    -- by a foreign key must exist before the table that references it.
-
     CREATE TABLE location (
         location_id int generated always as identity,
         city varchar(50) NOT NULL,
