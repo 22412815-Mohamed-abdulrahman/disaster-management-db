@@ -13,7 +13,7 @@ This repo has everything for the project: the ERD, the SQL to build and fill the
 | Member | What they did |
 |--------|---------------|
 | [Mohamed abdelrahman] | ERD, relational model, introduction and assumptions |
-| [Name] | DDL and cloud database setup |
+| [Mievee Uyy] | DDL and cloud database setup |
 | [Name] | DML (inserting, updating and deleting data) |
 | [Name] | Queries 1 to 8 |
 | [Name] | Queries 9 to 15, this repo, and the final report |
