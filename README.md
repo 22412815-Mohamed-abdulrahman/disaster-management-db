@@ -14,10 +14,10 @@ When a disaster strikes, emergency agencies need answers fast: where it happened
 | Member | Student No. | Contribution |
 |--------|-------------|--------------|
 | Mohamed Abdelrahman | 22412815 | ERD, relational model, introduction and assumptions |
-| Mievee Uyu | [Number] | DDL and cloud database setup |
+| Mievee Uyu | 22401288 | DDL and cloud database setup |
 | Ali Ibrahim | 22408428 | DML (inserting, updating and deleting data) |
-| [Name] | [Number] | Queries 1 to 8 |
-| [Name] | [Number] | Queries 9 to 16, repository and final report |
+| Mohamed Amine Hannaoui | 22411477 | Queries 1 to 8 |
+| Nurmukhammed Zholymbek | 22302071 | Queries 9 to 16, repository and final report |
 
 ## Repository contents
 
