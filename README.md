@@ -26,7 +26,7 @@ When a disaster strikes, emergency agencies need answers fast: where it happened
 | `ERD.png` | Entity-relationship diagram |
 | `ddl_disaster_management.sql` | Creates the 10 tables with keys, constraints and defaults |
 | `dml_disaster_management.sql` | Inserts sample data, then runs updates and deletes |
-| `queries.sql` | SQL queries for management reports *(coming soon)* |
+| `queries.sql` | SQL queries for management reports |
 | `disaster-management-db report .docx` | Full project report |
 
 ## Database design
