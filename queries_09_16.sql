@@ -9,8 +9,6 @@ FROM donation
 ORDER BY LENGTH(donor_name) DESC;
 
 
-
-
 SELECT
     victim_id,
     first_name,
@@ -26,8 +24,6 @@ WHERE birth_date IS NOT NULL
 ORDER BY age_at_registration DESC;
 
 
-
-
 SELECT
     category,
     COUNT(resource_id) AS total_resources,
@@ -38,8 +34,6 @@ SELECT
 FROM resource
 GROUP BY category
 ORDER BY average_cost DESC;
-
-
 
 
 SELECT
@@ -55,8 +49,6 @@ WHERE NOT EXISTS (
     WHERE rt.team_id = v.team_id
 )
 ORDER BY v.last_name;
-
-
 
 
 SELECT
@@ -81,8 +73,6 @@ GROUP BY
 ORDER BY total_distribution_cost DESC;
 
 
-
-
 SELECT
     rt.team_name,
     rt.specialty,
@@ -98,8 +88,6 @@ GROUP BY
     rt.team_name,
     rt.specialty
 ORDER BY team_rank;
-
-
 
 
 SELECT
@@ -119,8 +107,6 @@ SELECT
     END AS severity_level
 FROM disaster
 ORDER BY severity DESC, duration_days DESC;
-
-
 
 
 SELECT
